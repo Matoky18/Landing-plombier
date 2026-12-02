@@ -38,8 +38,6 @@ Aucune installation de dépendances npm n'est nécessaire.
 - Google Maps et WhatsApp — intégrations externes.
 - GitHub Pages — hébergement de la démonstration.
 
-La bibliothèque GSAP est également chargée dans la page, mais le script JavaScript actuel ne l'utilise pas.
-
 ## Structure du projet
 
 | Fichier ou dossier | Rôle |
@@ -53,6 +51,3 @@ La bibliothèque GSAP est également chargée dans la page, mais le script JavaS
 
 Ce site est une démonstration frontend destinée à présenter mes compétences en développement web et en responsive design. Les témoignages sont affichés à partir de contenu statique.
 
-## Licence
-
-Aucune licence open source n'est actuellement déclarée dans ce dépôt.
