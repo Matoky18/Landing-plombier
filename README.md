@@ -49,11 +49,9 @@ La bibliothèque GSAP est également chargée dans la page, mais le script JavaS
 | `script.js` | Gestion de la navigation mobile |
 | `image/` | Images et icônes |
 
-## Statut et limites actuelles
+## Statut du projet
 
-Ce projet est uniquement une démonstration frontend. Il ne comporte ni backend, ni base de données, ni système de réservation ou de gestion des demandes.
-
-Les coordonnées, témoignages et affirmations commerciales affichés ne sont pas vérifiés. Les liens WhatsApp et Google Maps doivent être configurés et vérifiés avant une utilisation commerciale. La section des avis utilise du contenu statique et non une API Google.
+Ce site est une démonstration frontend destinée à présenter mes compétences en développement web et en responsive design. Les témoignages sont affichés à partir de contenu statique.
 
 ## Licence
 
